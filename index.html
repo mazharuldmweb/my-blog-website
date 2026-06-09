@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Website</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="src/input.css">
+</head>
+
+<body>
+
+    <div id="progress"></div>
+
+    <!-- ─── HEADER ─── -->
+    <header>
+        <div class="header-inner">
+            <a href="#" class="logo">Ink<span>&</span>Ideas</a>
+            <nav>
+                <a href="#featured">Featured</a>
+                <a href="#categories">Topics</a>
+                <a href="#latest">Latest</a>
+                <a href="#authors">Authors</a>
+            </nav>
+            <button id="themeBtn" class="theme-btn">🌙 Dark</button>
+        </div>
+    </header>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero">
+        <div class="hero-tag">✦ Welcome to Ink &amp; Ideas</div>
+        <h1>Where <em>Curious Minds</em> Come to Read &amp; Grow</h1>
+        <p>Explore handpicked articles on technology, design, productivity, science, and the ideas shaping tomorrow.</p>
+        <div class="hero-search">
+            <input type="text" id="searchInput" placeholder="Search articles, topics, authors…">
+            <button>Search</button>
+        </div>
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-num">240+</div>
+                <div class="stat-label">Articles</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">18k</div>
+                <div class="stat-label">Readers</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">32</div>
+                <div class="stat-label">Authors</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">12</div>
+                <div class="stat-label">Topics</div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ─── FEATURED ─── -->
+    <section class="content" id="featured">
+        <div class="section-header">
+            <h2 class="section-title">✦ <span>Featured</span> Stories</h2>
+            <a href="#" class="see-all">View all →</a>
+        </div>
+        <div class="featured-grid">
+            <!-- Big card -->
+            <div class="card">
+                <div class="card-img"
+                    style="background:linear-gradient(135deg,#1e1b4b,#312e81,#4c1d95);font-size:4rem;">🤖</div>
+                <div class="card-body">
+                    <div class="card-tag">Artificial Intelligence</div>
+                    <h3>The Rise of Multimodal AI: How Machines Are Learning to See, Hear, and Think</h3>
+                    <p>We are entering a new era where AI doesn't just read text — it perceives the world in every form.
+                        From vision to audio to code, the next wave of AI is transforming how we live and work.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#7c6af7;">SR</div>
+                        <div class="meta-info"><strong>Sarah Rahman</strong>June 5, 2026</div>
+                        <div class="read-time">8 min read</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Side stack -->
+            <div class="side-stack">
+                <div class="card" style="flex:1;">
+                    <div class="card-img" style="aspect-ratio:16/7;background:linear-gradient(135deg,#1a2e1a,#14532d);">
+                        🌱</div>
+                    <div class="card-body">
+                        <div class="card-tag orange">Sustainability</div>
+                        <h3>Green Tech: The Startups Reinventing Our Planet</h3>
+                        <p>From carbon-capturing cement to lab-grown timber, meet the innovators building a cleaner
+                            world.</p>
+                        <div class="card-meta">
+                            <div class="avatar" style="background:#16a34a;">MA</div>
+                            <div class="meta-info"><strong>Mehmet Aydin</strong>June 3, 2026</div>
+                            <div class="read-time">5 min</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" style="flex:1;">
+                    <div class="card-body">
+                        <div class="card-tag" style="color:#f59e0b;">Design</div>
+                        <h3>Why Every Developer Needs to Learn Design Thinking in 2026</h3>
+                        <p>The gap between great code and great products is bridged by design. Here's your practical
+                            starting point.</p>
+                        <div class="card-meta">
+                            <div class="avatar" style="background:#f59e0b;color:#000;">LK</div>
+                            <div class="meta-info"><strong>Lisa Kim</strong>June 1, 2026</div>
+                            <div class="read-time">6 min</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ─── CATEGORIES ─── -->
+    <section class="content" id="categories">
+        <div class="section-header">
+            <h2 class="section-title">Browse by <span>Topic</span></h2>
+        </div>
+        <div class="cat-grid">
+            <div class="cat-card">
+                <div class="cat-icon">💻</div>
+                <div class="cat-name">Technology</div>
+                <div class="cat-count">48 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🎨</div>
+                <div class="cat-name">Design</div>
+                <div class="cat-count">31 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🧠</div>
+                <div class="cat-name">Science</div>
+                <div class="cat-count">27 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🚀</div>
+                <div class="cat-name">Startups</div>
+                <div class="cat-count">22 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">📊</div>
+                <div class="cat-name">Productivity</div>
+                <div class="cat-count">19 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🌍</div>
+                <div class="cat-name">Culture</div>
+                <div class="cat-count">24 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">💰</div>
+                <div class="cat-name">Finance</div>
+                <div class="cat-count">16 articles</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🎮</div>
+                <div class="cat-name">Gaming</div>
+                <div class="cat-count">14 articles</div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ─── LATEST POSTS ─── -->
+    <section class="content" id="latest">
+        <div class="section-header">
+            <h2 class="section-title">Latest <span>Articles</span></h2>
+            <a href="#" class="see-all">View all →</a>
+        </div>
+        <div class="posts-grid" id="blogContainer">
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#1e3a5f,#1e40af);">🔐</div>
+                <div class="card-body">
+                    <div class="card-tag">Cybersecurity</div>
+                    <h3>Passkeys Are Replacing Passwords — Are You Ready?</h3>
+                    <p>The passwordless future is here. Major platforms are migrating to passkeys, and here's everything
+                        you need to know about staying secure.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#1d4ed8;">JH</div>
+                        <div class="meta-info"><strong>James Holt</strong>June 7, 2026</div>
+                        <div class="read-time">7 min</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#3b1f2b,#9d174d);">🧬</div>
+                <div class="card-body">
+                    <div class="card-tag" style="color:#ec4899;">Health & Science</div>
+                    <h3>CRISPR 3.0: Gene Editing Just Got Frighteningly Precise</h3>
+                    <p>Researchers have achieved base-pair accuracy in living cells — a breakthrough that could cure
+                        genetic diseases once thought untreatable.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#be185d;">NP</div>
+                        <div class="meta-info"><strong>Nina Patel</strong>June 6, 2026</div>
+                        <div class="read-time">10 min</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#1c1917,#78350f);">☕</div>
+                <div class="card-body">
+                    <div class="card-tag orange">Productivity</div>
+                    <h3>The 5-Hour Workday: Science or Silicon Valley Fantasy?</h3>
+                    <p>Dozens of companies are piloting radical schedule changes. The results challenge everything we
+                        thought about productivity and burnout.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#c2410c;">TW</div>
+                        <div class="meta-info"><strong>Tom Walker</strong>June 4, 2026</div>
+                        <div class="read-time">6 min</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);">🌌</div>
+                <div class="card-body">
+                    <div class="card-tag" style="color:#38bdf8;">Space</div>
+                    <h3>Artemis IV's Moon Base Blueprint: What We Know So Far</h3>
+                    <p>NASA has revealed detailed plans for humanity's first permanent lunar outpost. Here's a breakdown
+                        of every module, from power to water recycling.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#0284c7;">CO</div>
+                        <div class="meta-info"><strong>Clara O'Brien</strong>June 2, 2026</div>
+                        <div class="read-time">9 min</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#14212b,#134e4a);">📱</div>
+                <div class="card-body">
+                    <div class="card-tag" style="color:#2dd4bf;">Mobile</div>
+                    <h3>Foldables in 2026: Finally a Product Worth Buying?</h3>
+                    <p>After years of fragile hinges and hefty prices, foldable phones have matured. We tested three
+                        flagship models to find out which actually delivers.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#0d9488;">RN</div>
+                        <div class="meta-info"><strong>Riya Nair</strong>May 30, 2026</div>
+                        <div class="read-time">8 min</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background:linear-gradient(135deg,#1e1a2e,#4a1d96);">🎨</div>
+                <div class="card-body">
+                    <div class="card-tag">Design</div>
+                    <h3>Variable Fonts and the Death of Static Typography</h3>
+                    <p>A single font file that can morph weight, width, and slant in real-time — variable fonts are
+                        quietly revolutionising web design.</p>
+                    <div class="card-meta">
+                        <div class="avatar" style="background:#7c3aed;">AK</div>
+                        <div class="meta-info"><strong>Arjun Kumar</strong>May 28, 2026</div>
+                        <div class="read-time">5 min</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ─── TAGS ─── -->
+    <section class="content">
+        <div class="section-header">
+            <h2 class="section-title">Popular <span>Tags</span></h2>
+        </div>
+        <div class="tags-cloud">
+            <span class="tag-pill">#AI</span><span class="tag-pill">#WebDev</span><span class="tag-pill">#Python</span>
+            <span class="tag-pill">#UXDesign</span><span class="tag-pill">#OpenSource</span><span
+                class="tag-pill">#MachineLearning</span>
+            <span class="tag-pill">#JavaScript</span><span class="tag-pill">#Blockchain</span><span
+                class="tag-pill">#Climatetech</span>
+            <span class="tag-pill">#NoCode</span><span class="tag-pill">#Productivity</span><span
+                class="tag-pill">#Startups</span>
+            <span class="tag-pill">#ReactJS</span><span class="tag-pill">#CloudComputing</span><span
+                class="tag-pill">#MentalHealth</span>
+            <span class="tag-pill">#SpaceTech</span><span class="tag-pill">#Cybersecurity</span><span
+                class="tag-pill">#Biotech</span>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ─── AUTHORS ─── -->
+    <section class="content" id="authors">
+        <div class="section-header">
+            <h2 class="section-title">Meet Our <span>Authors</span></h2>
+            <a href="#" class="see-all">All authors →</a>
+        </div>
+        <div class="authors-grid">
+            <div class="author-card">
+                <div class="author-avatar" style="background:rgba(124,106,247,.2);color:#7c6af7;">SR</div>
+                <div class="author-name">Sarah Rahman</div>
+                <div class="author-role">AI & Tech Writer</div>
+                <div class="author-posts">24 articles</div>
+            </div>
+            <div class="author-card">
+                <div class="author-avatar" style="background:rgba(16,185,129,.2);color:#10b981;">MA</div>
+                <div class="author-name">Mehmet Aydin</div>
+                <div class="author-role">Sustainability Reporter</div>
+                <div class="author-posts">18 articles</div>
+            </div>
+            <div class="author-card">
+                <div class="author-avatar" style="background:rgba(245,158,11,.2);color:#f59e0b;">LK</div>
+                <div class="author-name">Lisa Kim</div>
+                <div class="author-role">Design & UX</div>
+                <div class="author-posts">21 articles</div>
+            </div>
+            <div class="author-card">
+                <div class="author-avatar" style="background:rgba(236,72,153,.2);color:#ec4899;">NP</div>
+                <div class="author-name">Nina Patel</div>
+                <div class="author-role">Science Journalist</div>
+                <div class="author-posts">15 articles</div>
+            </div>
+            <div class="author-card">
+                <div class="author-avatar" style="background:rgba(249,115,22,.2);color:#f97316;">TW</div>
+                <div class="author-name">Tom Walker</div>
+                <div class="author-role">Productivity & Work</div>
+                <div class="author-posts">19 articles</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── NEWSLETTER ─── -->
+    <div class="newsletter">
+        <h2>Never Miss an Article ✦</h2>
+        <p>Join 18,000+ readers getting our best stories delivered every Tuesday morning. No spam, unsubscribe anytime.
+        </p>
+        <div class="nl-form">
+            <input type="email" placeholder="your@email.com">
+            <button>Subscribe Free</button>
+        </div>
+    </div>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Ink<span style="color:var(--accent);">&</span>Ideas</a>
+                    <p>A home for curious minds. We publish thoughtful writing on technology, science, design, and
+                        culture — every week since 2021.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Explore</h5>
+                    <a href="#">Featured</a>
+                    <a href="#">Latest</a>
+                    <a href="#">Topics</a>
+                    <a href="#">Authors</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Company</h5>
+                    <a href="#">About</a>
+                    <a href="#">Write for Us</a>
+                    <a href="#">Advertise</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Legal</h5>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Ink &amp; Ideas · Made with ❤️ for readers everywhere</p>
+                <div class="social-links">
+                    <a class="social-btn" title="Twitter/X">𝕏</a>
+                    <a class="social-btn" title="LinkedIn">in</a>
+                    <a class="social-btn" title="RSS">📡</a>
+                    <a class="social-btn" title="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backTop" title="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
